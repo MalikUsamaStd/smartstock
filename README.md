@@ -15,4 +15,4 @@ Manage products, suppliers, inventory, and orders.
 - Dockers and
 - GitHub Actions and workflows
 ## Contributors
-- Contributor: Muhammad Saleh
+- Contributor: Fahad Tamim
